@@ -1,0 +1,32 @@
+{
+  "issue": {
+    "repo": "langchain-ai/langgraphjs",
+    "number": 3622,
+    "title": "SDK: StreamController drops lifecycle.code from rootStore.error and submit onError",
+    "state": "open",
+    "labels": [],
+    "author": "kiqicc",
+    "updatedAt": "2026-12-21T11:09:20Z",
+    "url": "https://github.com/langchain-ai/langgraphjs/issues/3622"
+  },
+  "triage": {
+    "kind": "bug",
+    "confidence": "high",
+    "priority": "medium",
+    "suggestedLabels": [
+      "bug"
+    ],
+    "missingInfo": [
+      "expected behaviour"
+    ],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "needs-human",
+    "reasons": [
+      "ask the author for: expected behaviour"
+    ],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T01:01:25.990Z"
+}

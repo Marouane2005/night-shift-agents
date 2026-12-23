@@ -1,0 +1,30 @@
+{
+  "issue": {
+    "repo": "langchain-ai/langgraphjs",
+    "number": 3577,
+    "title": "Node recovery can consume an invalid typed interrupt answer",
+    "state": "open",
+    "labels": [],
+    "author": "xxxGameLifexxx",
+    "updatedAt": "2026-12-11T05:27:10Z",
+    "url": "https://github.com/langchain-ai/langgraphjs/issues/3577"
+  },
+  "triage": {
+    "kind": "feature",
+    "confidence": "low",
+    "priority": "medium",
+    "suggestedLabels": [
+      "enhancement"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "needs-human",
+    "reasons": [
+      "the kind \"feature\" is a guess, few signals matched"
+    ],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T03:31:00.987Z"
+}

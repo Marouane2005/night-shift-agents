@@ -1,0 +1,156 @@
+2026-12-23 00:45:31 UTC  system  shift started, ends at 2026-12-23 07:45:31 UTC, source: GitHub REST API, read-only, repositories: Marouane2005/AgentTaint, langchain-ai/langgraphjs, openai/openai-agents-js
+2026-12-23 00:45:31 UTC  system  cycle 1 started
+2026-12-23 00:45:32 UTC  system  Marouane2005/AgentTaint: 5 open issues, 5 new or updated, 3 open pull requests skipped
+2026-12-23 00:45:35 UTC  system  langchain-ai/langgraphjs: 91 open issues, 91 new or updated, 150 open pull requests skipped
+2026-12-23 00:45:36 UTC  system  openai/openai-agents-js: 3 open issues, 3 new or updated, 8 open pull requests skipped
+2026-12-23 00:45:43 UTC  system  issue Marouane2005/AgentTaint#55: fetch done, checkpoint saved: "Give the other PyPI packages a short README"
+2026-12-23 00:45:49 UTC  triager  issue Marouane2005/AgentTaint#55: triage done, checkpoint saved: docs, low priority, labels to add: documentation, packaging, possible duplicates: none
+2026-12-23 00:45:55 UTC  reviewer  issue Marouane2005/AgentTaint#55: review done, checkpoint saved: ready, nothing to flag
+2026-12-23 00:46:01 UTC  system  issue Marouane2005/AgentTaint#55: record done, checkpoint saved: result saved
+2026-12-23 00:46:08 UTC  system  issue langchain-ai/langgraphjs#3630: fetch done, checkpoint saved: "Pregel._streamIterator retains StreamMessagesHandler.seen messages and IterableReadableWritableStream closures after stream completion"
+2026-12-23 00:46:14 UTC  system  restarted, resuming from triage of issue langchain-ai/langgraphjs#3630 (already completed: fetch)
+2026-12-23 00:46:14 UTC  system  same shift since 2026-12-23 00:45:31 UTC, ends at 2026-12-23 07:45:31 UTC: 0 cycles and 1 issues already completed
+2026-12-23 00:46:20 UTC  triager  issue langchain-ai/langgraphjs#3630: triage done, checkpoint saved: bug, medium priority, labels to add: bug, possible duplicates: none
+2026-12-23 00:46:26 UTC  reviewer  issue langchain-ai/langgraphjs#3630: review done, checkpoint saved: needs a human: the kind "bug" is a guess, few signals matched
+2026-12-23 00:46:32 UTC  system  issue langchain-ai/langgraphjs#3630: record done, checkpoint saved: result saved
+2026-12-23 00:46:32 UTC  system  cycle 1 started
+2026-12-23 00:46:32 UTC  system  Marouane2005/AgentTaint: 5 open issues, 4 new or updated, 3 open pull requests skipped
+2026-12-23 00:46:32 UTC  system  langchain-ai/langgraphjs: 91 open issues, 90 new or updated, 150 open pull requests skipped
+2026-12-23 00:46:32 UTC  system  openai/openai-agents-js: 3 open issues, 3 new or updated, 8 open pull requests skipped
+2026-12-23 00:46:39 UTC  system  issue Marouane2005/AgentTaint#54: fetch done, checkpoint saved: "Read the console version chip from the API"
+2026-12-23 00:46:45 UTC  triager  issue Marouane2005/AgentTaint#54: triage done, checkpoint saved: feature, low priority, labels to add: enhancement, dashboard, possible duplicates: none
+2026-12-23 00:46:51 UTC  reviewer  issue Marouane2005/AgentTaint#54: review done, checkpoint saved: ready, nothing to flag
+2026-12-23 00:46:57 UTC  system  issue Marouane2005/AgentTaint#54: record done, checkpoint saved: result saved
+2026-12-23 00:47:04 UTC  system  issue langchain-ai/langgraphjs#3627: fetch done, checkpoint saved: "SDK: StreamError drops the error event's extra fields, so isUnknownInterruptError() narrows to an error without reason/interruptIds/pendingIds"
+2026-12-23 00:47:10 UTC  triager  issue langchain-ai/langgraphjs#3627: triage done, checkpoint saved: bug, medium priority, labels to add: bug, possible duplicates: none
+2026-12-23 00:47:16 UTC  reviewer  issue langchain-ai/langgraphjs#3627: review done, checkpoint saved: ready, nothing to flag
+2026-12-23 00:47:22 UTC  system  issue langchain-ai/langgraphjs#3627: record done, checkpoint saved: result saved
+2026-12-23 00:47:22 UTC  system  heartbeat: cycle 1 done, 2 of 97 pending issues triaged, next cycle at 2026-12-23 01:00:31 UTC
+2026-12-23 01:00:31 UTC  system  cycle 2 started
+2026-12-23 01:00:32 UTC  system  Marouane2005/AgentTaint: 5 open issues, 3 new or updated, 3 open pull requests skipped
+2026-12-23 01:00:35 UTC  system  langchain-ai/langgraphjs: 91 open issues, 89 new or updated, 150 open pull requests skipped
+2026-12-23 01:00:36 UTC  system  openai/openai-agents-js: 3 open issues, 3 new or updated, 8 open pull requests skipped
+2026-12-23 01:00:43 UTC  system  issue Marouane2005/AgentTaint#53: fetch done, checkpoint saved: "Have `agenttaint doctor` name the policy preset"
+2026-12-23 01:00:49 UTC  triager  issue Marouane2005/AgentTaint#53: triage done, checkpoint saved: feature, low priority, labels to add: enhancement, cli, possible duplicates: none
+2026-12-23 01:00:55 UTC  reviewer  issue Marouane2005/AgentTaint#53: review done, checkpoint saved: ready, nothing to flag
+2026-12-23 01:01:01 UTC  system  issue Marouane2005/AgentTaint#53: record done, checkpoint saved: result saved
+2026-12-23 01:01:07 UTC  system  issue langchain-ai/langgraphjs#3622: fetch done, checkpoint saved: "SDK: StreamController drops lifecycle.code from rootStore.error and submit onError"
+2026-12-23 01:01:13 UTC  triager  issue langchain-ai/langgraphjs#3622: triage done, checkpoint saved: bug, medium priority, labels to add: bug, possible duplicates: none
+2026-12-23 01:01:19 UTC  reviewer  issue langchain-ai/langgraphjs#3622: review done, checkpoint saved: needs a human: ask the author for: expected behaviour
+2026-12-23 01:01:25 UTC  system  issue langchain-ai/langgraphjs#3622: record done, checkpoint saved: result saved
+2026-12-23 01:01:25 UTC  system  heartbeat: cycle 2 done, 2 of 95 pending issues triaged, next cycle at 2026-12-23 01:15:31 UTC
+2026-12-23 01:15:31 UTC  system  cycle 3 started
+2026-12-23 01:15:32 UTC  system  Marouane2005/AgentTaint: 5 open issues, 2 new or updated, 3 open pull requests skipped
+2026-12-23 01:15:35 UTC  system  langchain-ai/langgraphjs: 91 open issues, 88 new or updated, 150 open pull requests skipped
+2026-12-23 01:15:36 UTC  system  openai/openai-agents-js: 3 open issues, 3 new or updated, 8 open pull requests skipped
+2026-12-23 01:15:43 UTC  system  issue Marouane2005/AgentTaint#52: fetch done, checkpoint saved: "Point older "not evaluated" notes at the later AgentDojo reports"
+2026-12-23 01:15:49 UTC  triager  issue Marouane2005/AgentTaint#52: triage done, checkpoint saved: docs, low priority, labels to add: documentation, possible duplicates: none
+2026-12-23 01:15:55 UTC  reviewer  issue Marouane2005/AgentTaint#52: review done, checkpoint saved: ready, nothing to flag
+2026-12-23 01:16:01 UTC  system  issue Marouane2005/AgentTaint#52: record done, checkpoint saved: result saved
+2026-12-23 01:16:08 UTC  system  issue langchain-ai/langgraphjs#3615: fetch done, checkpoint saved: "AsyncBatchedStore.batch throws inside graph runs; Python's AsyncBatchedBaseStore supports abatch"
+2026-12-23 01:16:14 UTC  triager  issue langchain-ai/langgraphjs#3615: triage done, checkpoint saved: feature, medium priority, labels to add: enhancement, possible duplicates: none
+2026-12-23 01:16:20 UTC  reviewer  issue langchain-ai/langgraphjs#3615: review done, checkpoint saved: needs a human: the kind "feature" is a guess, few signals matched
+2026-12-23 01:16:26 UTC  system  issue langchain-ai/langgraphjs#3615: record done, checkpoint saved: result saved
+2026-12-23 01:16:26 UTC  system  heartbeat: cycle 3 done, 2 of 93 pending issues triaged, next cycle at 2026-12-23 01:30:31 UTC
+2026-12-23 01:30:31 UTC  system  cycle 4 started
+2026-12-23 01:30:32 UTC  system  Marouane2005/AgentTaint: 5 open issues, 1 new or updated, 3 open pull requests skipped
+2026-12-23 01:30:35 UTC  system  langchain-ai/langgraphjs: 91 open issues, 87 new or updated, 150 open pull requests skipped
+2026-12-23 01:30:36 UTC  system  openai/openai-agents-js: 3 open issues, 3 new or updated, 8 open pull requests skipped
+2026-12-23 01:30:42 UTC  system  issue Marouane2005/AgentTaint#51: fetch done, checkpoint saved: "Add a delete control on the waitlist admin page"
+2026-12-23 01:30:48 UTC  triager  issue Marouane2005/AgentTaint#51: triage done, checkpoint saved: feature, low priority, labels to add: enhancement, dashboard, possible duplicates: none
+2026-12-23 01:30:54 UTC  reviewer  issue Marouane2005/AgentTaint#51: review done, checkpoint saved: ready, nothing to flag
+2026-12-23 01:31:00 UTC  system  issue Marouane2005/AgentTaint#51: record done, checkpoint saved: result saved
+2026-12-23 01:31:07 UTC  system  issue langchain-ai/langgraphjs#3614: fetch done, checkpoint saved: "Swarm handoff drops the source agent's human-approval rule"
+2026-12-23 01:31:13 UTC  triager  issue langchain-ai/langgraphjs#3614: triage done, checkpoint saved: bug, medium priority, labels to add: bug, possible duplicates: none
+2026-12-23 01:31:19 UTC  reviewer  issue langchain-ai/langgraphjs#3614: review done, checkpoint saved: needs a human: the kind "bug" is a guess, few signals matched
+2026-12-23 01:31:25 UTC  system  issue langchain-ai/langgraphjs#3614: record done, checkpoint saved: result saved
+2026-12-23 01:31:25 UTC  system  heartbeat: cycle 4 done, 2 of 91 pending issues triaged, next cycle at 2026-12-23 01:45:31 UTC
+2026-12-23 02:53:38 UTC  system  cycle 5 started
+2026-12-23 02:53:39 UTC  system  Marouane2005/AgentTaint: 5 open issues, 0 new or updated, 3 open pull requests skipped
+2026-12-23 02:53:42 UTC  system  langchain-ai/langgraphjs: 91 open issues, 86 new or updated, 150 open pull requests skipped
+2026-12-23 02:53:43 UTC  system  openai/openai-agents-js: 3 open issues, 3 new or updated, 8 open pull requests skipped
+2026-12-23 02:53:49 UTC  system  issue langchain-ai/langgraphjs#3606: fetch done, checkpoint saved: "SDK: run-stream reconnect gives up on "Failed to fetch" because AsyncCaller rethrows it as ConnectionError, ignoring maxReconnectAttempts"
+2026-12-23 02:53:55 UTC  triager  issue langchain-ai/langgraphjs#3606: triage done, checkpoint saved: bug, medium priority, labels to add: bug, possible duplicates: none
+2026-12-23 02:54:01 UTC  reviewer  issue langchain-ai/langgraphjs#3606: review done, checkpoint saved: needs a human: the kind "bug" is a guess, few signals matched
+2026-12-23 02:54:07 UTC  system  issue langchain-ai/langgraphjs#3606: record done, checkpoint saved: result saved
+2026-12-23 02:54:14 UTC  system  issue openai/openai-agents-js#3075: fetch done, checkpoint saved: "Approvals inside a namespaced `Agent.asTool()` can't be resolved after `RunState.fromString()`"
+2026-12-23 02:54:20 UTC  triager  issue openai/openai-agents-js#3075: triage done, checkpoint saved: bug, medium priority, labels to add: bug, possible duplicates: none
+2026-12-23 02:54:26 UTC  reviewer  issue openai/openai-agents-js#3075: review done, checkpoint saved: ready, nothing to flag
+2026-12-23 02:54:32 UTC  system  issue openai/openai-agents-js#3075: record done, checkpoint saved: result saved
+2026-12-23 02:54:32 UTC  system  heartbeat: cycle 5 done, 2 of 89 pending issues triaged, next cycle at 2026-12-23 03:00:31 UTC
+2026-12-23 03:00:31 UTC  system  cycle 6 started
+2026-12-23 03:00:32 UTC  system  Marouane2005/AgentTaint: 5 open issues, 0 new or updated, 3 open pull requests skipped
+2026-12-23 03:00:35 UTC  system  langchain-ai/langgraphjs: 91 open issues, 85 new or updated, 150 open pull requests skipped
+2026-12-23 03:00:36 UTC  system  openai/openai-agents-js: 3 open issues, 2 new or updated, 8 open pull requests skipped
+2026-12-23 03:00:43 UTC  system  issue langchain-ai/langgraphjs#3601: fetch done, checkpoint saved: "Heads-up: LangGraph JS 1.8.0 is an open agent-security benchmark (results before publication)"
+2026-12-23 03:00:49 UTC  triager  issue langchain-ai/langgraphjs#3601: triage done, checkpoint saved: bug, high priority, labels to add: bug, possible duplicates: none
+2026-12-23 03:00:55 UTC  reviewer  issue langchain-ai/langgraphjs#3601: review done, checkpoint saved: needs a human: the kind "bug" is a guess, few signals matched; high priority; ask the author for: expected behaviour
+2026-12-23 03:01:01 UTC  system  issue langchain-ai/langgraphjs#3601: record done, checkpoint saved: result saved
+2026-12-23 03:01:08 UTC  system  issue openai/openai-agents-js#3034: fetch done, checkpoint saved: "OpenAIConversationsSession throws on conversations that contain a developer message"
+2026-12-23 03:01:14 UTC  triager  issue openai/openai-agents-js#3034: triage done, checkpoint saved: bug, medium priority, labels to add: bug, possible duplicates: none
+2026-12-23 03:01:20 UTC  reviewer  issue openai/openai-agents-js#3034: review done, checkpoint saved: needs a human: the kind "bug" is a guess, few signals matched
+2026-12-23 03:01:26 UTC  system  issue openai/openai-agents-js#3034: record done, checkpoint saved: result saved
+2026-12-23 03:01:26 UTC  system  heartbeat: cycle 6 done, 2 of 87 pending issues triaged, next cycle at 2026-12-23 03:15:31 UTC
+2026-12-23 03:15:31 UTC  system  cycle 7 started
+2026-12-23 03:15:32 UTC  system  Marouane2005/AgentTaint: 5 open issues, 0 new or updated, 3 open pull requests skipped
+2026-12-23 03:15:35 UTC  system  langchain-ai/langgraphjs: 91 open issues, 84 new or updated, 150 open pull requests skipped
+2026-12-23 03:15:36 UTC  system  openai/openai-agents-js: 3 open issues, 1 new or updated, 9 open pull requests skipped
+2026-12-23 03:15:43 UTC  system  issue langchain-ai/langgraphjs#3590: fetch done, checkpoint saved: "A parallel sibling's error can abort a task between its `Command` update and its goto, so resume silently drops the goto"
+2026-12-23 03:15:49 UTC  triager  issue langchain-ai/langgraphjs#3590: triage done, checkpoint saved: bug, medium priority, labels to add: bug, possible duplicates: none
+2026-12-23 03:15:55 UTC  reviewer  issue langchain-ai/langgraphjs#3590: review done, checkpoint saved: ready, nothing to flag
+2026-12-23 03:16:01 UTC  system  issue langchain-ai/langgraphjs#3590: record done, checkpoint saved: result saved
+2026-12-23 03:16:07 UTC  system  issue openai/openai-agents-js#645: fetch done, checkpoint saved: "Add support for adding function call items to conversation history via `updateHistory`"
+2026-12-23 03:16:13 UTC  triager  issue openai/openai-agents-js#645: triage done, checkpoint saved: feature, medium priority, labels to add: none, possible duplicates: none
+2026-12-23 03:16:20 UTC  reviewer  issue openai/openai-agents-js#645: review done, checkpoint saved: ready, nothing to flag
+2026-12-23 03:16:26 UTC  system  issue openai/openai-agents-js#645: record done, checkpoint saved: result saved
+2026-12-23 03:16:26 UTC  system  heartbeat: cycle 7 done, 2 of 85 pending issues triaged, next cycle at 2026-12-23 03:30:31 UTC
+2026-12-23 03:30:31 UTC  system  cycle 8 started
+2026-12-23 03:30:32 UTC  system  Marouane2005/AgentTaint: 5 open issues, 0 new or updated, 3 open pull requests skipped
+2026-12-23 03:30:35 UTC  system  langchain-ai/langgraphjs: 91 open issues, 83 new or updated, 150 open pull requests skipped
+2026-12-23 03:30:36 UTC  system  openai/openai-agents-js: 3 open issues, 0 new or updated, 8 open pull requests skipped
+2026-12-23 03:30:42 UTC  system  issue langchain-ai/langgraphjs#3577: fetch done, checkpoint saved: "Node recovery can consume an invalid typed interrupt answer"
+2026-12-23 03:30:48 UTC  triager  issue langchain-ai/langgraphjs#3577: triage done, checkpoint saved: feature, medium priority, labels to add: enhancement, possible duplicates: none
+2026-12-23 03:30:54 UTC  reviewer  issue langchain-ai/langgraphjs#3577: review done, checkpoint saved: needs a human: the kind "feature" is a guess, few signals matched
+2026-12-23 03:31:00 UTC  system  issue langchain-ai/langgraphjs#3577: record done, checkpoint saved: result saved
+2026-12-23 03:31:07 UTC  system  issue langchain-ai/langgraphjs#3576: fetch done, checkpoint saved: "StateGraph assigns message IDs to fields outside its input schema"
+2026-12-23 03:31:13 UTC  triager  issue langchain-ai/langgraphjs#3576: triage done, checkpoint saved: bug, medium priority, labels to add: bug, possible duplicates: none
+2026-12-23 03:31:19 UTC  reviewer  issue langchain-ai/langgraphjs#3576: review done, checkpoint saved: needs a human: the kind "bug" is a guess, few signals matched
+2026-12-23 03:31:25 UTC  system  issue langchain-ai/langgraphjs#3576: record done, checkpoint saved: result saved
+2026-12-23 03:31:25 UTC  system  heartbeat: cycle 8 done, 2 of 83 pending issues triaged, next cycle at 2026-12-23 03:45:31 UTC
+2026-12-23 03:45:31 UTC  system  cycle 9 started
+2026-12-23 03:45:32 UTC  system  Marouane2005/AgentTaint: 5 open issues, 0 new or updated, 3 open pull requests skipped
+2026-12-23 03:45:35 UTC  system  langchain-ai/langgraphjs: 91 open issues, 81 new or updated, 150 open pull requests skipped
+2026-12-23 03:45:36 UTC  system  openai/openai-agents-js: 3 open issues, 0 new or updated, 8 open pull requests skipped
+2026-12-23 03:45:42 UTC  system  issue langchain-ai/langgraphjs#3543: fetch done, checkpoint saved: "checkpoint-redis: deleteThread("a") also deletes every thread whose id starts with "a:""
+2026-12-23 03:45:48 UTC  triager  issue langchain-ai/langgraphjs#3543: triage done, checkpoint saved: bug, medium priority, labels to add: bug, possible duplicates: none
+2026-12-23 03:45:54 UTC  reviewer  issue langchain-ai/langgraphjs#3543: review done, checkpoint saved: needs a human: the kind "bug" is a guess, few signals matched; ask the author for: expected behaviour
+2026-12-23 03:46:00 UTC  system  issue langchain-ai/langgraphjs#3543: record done, checkpoint saved: result saved
+2026-12-23 03:46:07 UTC  system  issue langchain-ai/langgraphjs#3532: fetch done, checkpoint saved: "useStream always requests the "values" stream mode when messages are read, even with an explicit streamMode"
+2026-12-23 03:46:13 UTC  triager  issue langchain-ai/langgraphjs#3532: triage done, checkpoint saved: docs, low priority, labels to add: documentation, possible duplicates: none
+2026-12-23 03:46:19 UTC  reviewer  issue langchain-ai/langgraphjs#3532: review done, checkpoint saved: needs a human: the kind "docs" is a guess, few signals matched
+2026-12-23 03:46:25 UTC  system  issue langchain-ai/langgraphjs#3532: record done, checkpoint saved: result saved
+2026-12-23 03:46:25 UTC  system  heartbeat: cycle 9 done, 2 of 81 pending issues triaged, next cycle at 2026-12-23 04:00:31 UTC
+2026-12-23 07:23:25 UTC  system  cycle 10 started
+2026-12-23 07:23:26 UTC  system  Marouane2005/AgentTaint: 5 open issues, 0 new or updated, 3 open pull requests skipped
+2026-12-23 07:23:30 UTC  system  langchain-ai/langgraphjs: 91 open issues, 79 new or updated, 151 open pull requests skipped
+2026-12-23 07:23:30 UTC  system  openai/openai-agents-js: 3 open issues, 0 new or updated, 10 open pull requests skipped
+2026-12-23 07:23:37 UTC  system  issue langchain-ai/langgraphjs#3449: fetch done, checkpoint saved: "SubagentDiscovery binds every concurrent subagent from one tool node to the first one's namespace"
+2026-12-23 07:23:43 UTC  triager  issue langchain-ai/langgraphjs#3449: triage done, checkpoint saved: bug, medium priority, labels to add: bug, possible duplicates: none
+2026-12-23 07:23:49 UTC  reviewer  issue langchain-ai/langgraphjs#3449: review done, checkpoint saved: needs a human: the kind "bug" is a guess, few signals matched
+2026-12-23 07:23:55 UTC  system  issue langchain-ai/langgraphjs#3449: record done, checkpoint saved: result saved
+2026-12-23 07:24:02 UTC  system  issue langchain-ai/langgraphjs#3425: fetch done, checkpoint saved: "useStream: a failed thread history load is an unhandled promise rejection"
+2026-12-23 07:24:08 UTC  triager  issue langchain-ai/langgraphjs#3425: triage done, checkpoint saved: bug, medium priority, labels to add: bug, possible duplicates: none
+2026-12-23 07:24:14 UTC  reviewer  issue langchain-ai/langgraphjs#3425: review done, checkpoint saved: needs a human: the kind "bug" is a guess, few signals matched
+2026-12-23 07:24:20 UTC  system  issue langchain-ai/langgraphjs#3425: record done, checkpoint saved: result saved
+2026-12-23 07:24:20 UTC  system  heartbeat: cycle 10 done, 2 of 79 pending issues triaged, next cycle at 2026-12-23 07:30:31 UTC
+2026-12-23 07:30:31 UTC  system  cycle 11 started
+2026-12-23 07:30:32 UTC  system  Marouane2005/AgentTaint: 5 open issues, 0 new or updated, 3 open pull requests skipped
+2026-12-23 07:30:35 UTC  system  langchain-ai/langgraphjs: 91 open issues, 77 new or updated, 151 open pull requests skipped
+2026-12-23 07:30:36 UTC  system  openai/openai-agents-js: 3 open issues, 0 new or updated, 10 open pull requests skipped
+2026-12-23 07:32:08 UTC  system  issue langchain-ai/langgraphjs#3418: fetch done, checkpoint saved: "langgraph-api: getState ignores select on the /threads/:thread_id/state endpoints"
+2026-12-23 08:00:12 UTC  triager  issue langchain-ai/langgraphjs#3418: triage done, checkpoint saved: bug, medium priority, labels to add: bug, possible duplicates: none
+2026-12-23 08:00:18 UTC  reviewer  issue langchain-ai/langgraphjs#3418: review done, checkpoint saved: needs a human: the kind "bug" is a guess, few signals matched
+2026-12-23 08:00:24 UTC  system  issue langchain-ai/langgraphjs#3418: record done, checkpoint saved: result saved
+2026-12-23 08:00:24 UTC  system  error: the shift ended before every pending issue was triaged
+2026-12-23 08:00:24 UTC  system  heartbeat: cycle 11 done, 1 of 77 pending issues triaged, next cycle at 2026-12-23 08:00:31 UTC
+2026-12-23 08:00:24 UTC  system  shift finished: 11 cycles, 23 issues triaged, report written to runs/morning-report.md

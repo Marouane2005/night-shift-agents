@@ -1,0 +1,31 @@
+{
+  "issue": {
+    "repo": "Marouane2005/AgentTaint",
+    "number": 55,
+    "title": "Give the other PyPI packages a short README",
+    "state": "open",
+    "labels": [
+      "good first issue"
+    ],
+    "author": "Marouane2005",
+    "updatedAt": "2026-12-09T19:28:20Z",
+    "url": "https://github.com/Marouane2005/AgentTaint/issues/55"
+  },
+  "triage": {
+    "kind": "docs",
+    "confidence": "high",
+    "priority": "low",
+    "suggestedLabels": [
+      "documentation",
+      "packaging"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "ready",
+    "reasons": [],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T00:46:01.271Z"
+}

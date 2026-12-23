@@ -1,0 +1,30 @@
+{
+  "issue": {
+    "repo": "Marouane2005/AgentTaint",
+    "number": 52,
+    "title": "Point older \"not evaluated\" notes at the later AgentDojo reports",
+    "state": "open",
+    "labels": [
+      "good first issue"
+    ],
+    "author": "Marouane2005",
+    "updatedAt": "2026-12-09T19:28:09Z",
+    "url": "https://github.com/Marouane2005/AgentTaint/issues/52"
+  },
+  "triage": {
+    "kind": "docs",
+    "confidence": "high",
+    "priority": "low",
+    "suggestedLabels": [
+      "documentation"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "ready",
+    "reasons": [],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T01:16:01.356Z"
+}

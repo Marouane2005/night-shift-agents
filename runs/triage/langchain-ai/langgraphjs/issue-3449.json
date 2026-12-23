@@ -1,0 +1,30 @@
+{
+  "issue": {
+    "repo": "langchain-ai/langgraphjs",
+    "number": 3449,
+    "title": "SubagentDiscovery binds every concurrent subagent from one tool node to the first one's namespace",
+    "state": "open",
+    "labels": [],
+    "author": "JoeDo",
+    "updatedAt": "2026-11-24T18:07:25Z",
+    "url": "https://github.com/langchain-ai/langgraphjs/issues/3449"
+  },
+  "triage": {
+    "kind": "bug",
+    "confidence": "low",
+    "priority": "medium",
+    "suggestedLabels": [
+      "bug"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "needs-human",
+    "reasons": [
+      "the kind \"bug\" is a guess, few signals matched"
+    ],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T07:23:55.604Z"
+}

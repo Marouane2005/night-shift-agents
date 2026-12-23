@@ -1,0 +1,28 @@
+{
+  "issue": {
+    "repo": "openai/openai-agents-js",
+    "number": 3075,
+    "title": "Approvals inside a namespaced `Agent.asTool()` can't be resolved after `RunState.fromString()`",
+    "state": "open",
+    "labels": [],
+    "author": "sarptandoven",
+    "updatedAt": "2026-12-22T04:02:19Z",
+    "url": "https://github.com/openai/openai-agents-js/issues/3075"
+  },
+  "triage": {
+    "kind": "bug",
+    "confidence": "high",
+    "priority": "medium",
+    "suggestedLabels": [
+      "bug"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "ready",
+    "reasons": [],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T02:54:32.915Z"
+}

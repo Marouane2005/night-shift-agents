@@ -1,0 +1,30 @@
+{
+  "issue": {
+    "repo": "langchain-ai/langgraphjs",
+    "number": 3606,
+    "title": "SDK: run-stream reconnect gives up on \"Failed to fetch\" because AsyncCaller rethrows it as ConnectionError, ignoring maxReconnectAttempts",
+    "state": "open",
+    "labels": [],
+    "author": "shubham-scispace",
+    "updatedAt": "2026-12-15T11:29:49Z",
+    "url": "https://github.com/langchain-ai/langgraphjs/issues/3606"
+  },
+  "triage": {
+    "kind": "bug",
+    "confidence": "low",
+    "priority": "medium",
+    "suggestedLabels": [
+      "bug"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "needs-human",
+    "reasons": [
+      "the kind \"bug\" is a guess, few signals matched"
+    ],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T02:54:07.967Z"
+}

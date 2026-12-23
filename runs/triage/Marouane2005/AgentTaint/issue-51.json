@@ -1,0 +1,31 @@
+{
+  "issue": {
+    "repo": "Marouane2005/AgentTaint",
+    "number": 51,
+    "title": "Add a delete control on the waitlist admin page",
+    "state": "open",
+    "labels": [
+      "good first issue"
+    ],
+    "author": "Marouane2005",
+    "updatedAt": "2026-12-09T19:28:04Z",
+    "url": "https://github.com/Marouane2005/AgentTaint/issues/51"
+  },
+  "triage": {
+    "kind": "feature",
+    "confidence": "high",
+    "priority": "low",
+    "suggestedLabels": [
+      "enhancement",
+      "dashboard"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "ready",
+    "reasons": [],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T01:31:00.910Z"
+}

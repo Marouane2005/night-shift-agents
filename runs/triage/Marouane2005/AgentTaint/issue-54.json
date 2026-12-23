@@ -1,0 +1,31 @@
+{
+  "issue": {
+    "repo": "Marouane2005/AgentTaint",
+    "number": 54,
+    "title": "Read the console version chip from the API",
+    "state": "open",
+    "labels": [
+      "good first issue"
+    ],
+    "author": "Marouane2005",
+    "updatedAt": "2026-12-09T19:28:17Z",
+    "url": "https://github.com/Marouane2005/AgentTaint/issues/54"
+  },
+  "triage": {
+    "kind": "feature",
+    "confidence": "high",
+    "priority": "low",
+    "suggestedLabels": [
+      "enhancement",
+      "dashboard"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "ready",
+    "reasons": [],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T00:46:57.953Z"
+}

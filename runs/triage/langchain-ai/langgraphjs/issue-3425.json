@@ -1,0 +1,30 @@
+{
+  "issue": {
+    "repo": "langchain-ai/langgraphjs",
+    "number": 3425,
+    "title": "useStream: a failed thread history load is an unhandled promise rejection",
+    "state": "open",
+    "labels": [],
+    "author": "connorimes",
+    "updatedAt": "2026-11-23T14:12:16Z",
+    "url": "https://github.com/langchain-ai/langgraphjs/issues/3425"
+  },
+  "triage": {
+    "kind": "bug",
+    "confidence": "low",
+    "priority": "medium",
+    "suggestedLabels": [
+      "bug"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "needs-human",
+    "reasons": [
+      "the kind \"bug\" is a guess, few signals matched"
+    ],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T07:24:20.493Z"
+}

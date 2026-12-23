@@ -1,0 +1,34 @@
+{
+  "issue": {
+    "repo": "langchain-ai/langgraphjs",
+    "number": 3601,
+    "title": "Heads-up: LangGraph JS 1.8.0 is an open agent-security benchmark (results before publication)",
+    "state": "open",
+    "labels": [],
+    "author": "MuhammadAiez",
+    "updatedAt": "2026-12-15T22:32:59Z",
+    "url": "https://github.com/langchain-ai/langgraphjs/issues/3601"
+  },
+  "triage": {
+    "kind": "bug",
+    "confidence": "low",
+    "priority": "high",
+    "suggestedLabels": [
+      "bug"
+    ],
+    "missingInfo": [
+      "expected behaviour"
+    ],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "needs-human",
+    "reasons": [
+      "the kind \"bug\" is a guess, few signals matched",
+      "high priority",
+      "ask the author for: expected behaviour"
+    ],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T03:01:01.211Z"
+}

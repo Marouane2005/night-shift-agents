@@ -1,0 +1,30 @@
+{
+  "issue": {
+    "repo": "langchain-ai/langgraphjs",
+    "number": 3614,
+    "title": "Swarm handoff drops the source agent's human-approval rule",
+    "state": "open",
+    "labels": [],
+    "author": "aT0ngMu",
+    "updatedAt": "2026-12-22T17:42:28Z",
+    "url": "https://github.com/langchain-ai/langgraphjs/issues/3614"
+  },
+  "triage": {
+    "kind": "bug",
+    "confidence": "low",
+    "priority": "medium",
+    "suggestedLabels": [
+      "bug"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "needs-human",
+    "reasons": [
+      "the kind \"bug\" is a guess, few signals matched"
+    ],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T01:31:25.727Z"
+}

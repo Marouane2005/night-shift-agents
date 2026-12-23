@@ -1,0 +1,28 @@
+{
+  "issue": {
+    "repo": "langchain-ai/langgraphjs",
+    "number": 3590,
+    "title": "A parallel sibling's error can abort a task between its `Command` update and its goto, so resume silently drops the goto",
+    "state": "open",
+    "labels": [],
+    "author": "Leon-Weigel",
+    "updatedAt": "2026-12-13T17:22:47Z",
+    "url": "https://github.com/langchain-ai/langgraphjs/issues/3590"
+  },
+  "triage": {
+    "kind": "bug",
+    "confidence": "high",
+    "priority": "medium",
+    "suggestedLabels": [
+      "bug"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "ready",
+    "reasons": [],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T03:16:01.121Z"
+}

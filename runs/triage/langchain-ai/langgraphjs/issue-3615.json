@@ -1,0 +1,30 @@
+{
+  "issue": {
+    "repo": "langchain-ai/langgraphjs",
+    "number": 3615,
+    "title": "AsyncBatchedStore.batch throws inside graph runs; Python's AsyncBatchedBaseStore supports abatch",
+    "state": "open",
+    "labels": [],
+    "author": "FlorianSp2000",
+    "updatedAt": "2026-12-18T12:57:23Z",
+    "url": "https://github.com/langchain-ai/langgraphjs/issues/3615"
+  },
+  "triage": {
+    "kind": "feature",
+    "confidence": "low",
+    "priority": "medium",
+    "suggestedLabels": [
+      "enhancement"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "needs-human",
+    "reasons": [
+      "the kind \"feature\" is a guess, few signals matched"
+    ],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T01:16:26.098Z"
+}

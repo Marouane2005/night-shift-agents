@@ -1,0 +1,29 @@
+{
+  "issue": {
+    "repo": "openai/openai-agents-js",
+    "number": 645,
+    "title": "Add support for adding function call items to conversation history via `updateHistory`",
+    "state": "open",
+    "labels": [
+      "enhancement",
+      "package:agents-realtime"
+    ],
+    "author": "aiddun",
+    "updatedAt": "2026-12-17T04:28:37Z",
+    "url": "https://github.com/openai/openai-agents-js/issues/645"
+  },
+  "triage": {
+    "kind": "feature",
+    "confidence": "high",
+    "priority": "medium",
+    "suggestedLabels": [],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "ready",
+    "reasons": [],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T03:16:26.008Z"
+}

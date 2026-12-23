@@ -1,0 +1,33 @@
+{
+  "issue": {
+    "repo": "langchain-ai/langgraphjs",
+    "number": 3543,
+    "title": "checkpoint-redis: deleteThread(\"a\") also deletes every thread whose id starts with \"a:\"",
+    "state": "open",
+    "labels": [],
+    "author": "mac146",
+    "updatedAt": "2026-12-07T12:26:21Z",
+    "url": "https://github.com/langchain-ai/langgraphjs/issues/3543"
+  },
+  "triage": {
+    "kind": "bug",
+    "confidence": "low",
+    "priority": "medium",
+    "suggestedLabels": [
+      "bug"
+    ],
+    "missingInfo": [
+      "expected behaviour"
+    ],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "needs-human",
+    "reasons": [
+      "the kind \"bug\" is a guess, few signals matched",
+      "ask the author for: expected behaviour"
+    ],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T03:46:00.923Z"
+}

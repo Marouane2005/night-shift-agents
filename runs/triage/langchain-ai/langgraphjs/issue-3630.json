@@ -1,0 +1,30 @@
+{
+  "issue": {
+    "repo": "langchain-ai/langgraphjs",
+    "number": 3630,
+    "title": "Pregel._streamIterator retains StreamMessagesHandler.seen messages and IterableReadableWritableStream closures after stream completion",
+    "state": "open",
+    "labels": [],
+    "author": "tomtomyang",
+    "updatedAt": "2026-12-22T09:22:32Z",
+    "url": "https://github.com/langchain-ai/langgraphjs/issues/3630"
+  },
+  "triage": {
+    "kind": "bug",
+    "confidence": "low",
+    "priority": "medium",
+    "suggestedLabels": [
+      "bug"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "needs-human",
+    "reasons": [
+      "the kind \"bug\" is a guess, few signals matched"
+    ],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T00:46:32.913Z"
+}

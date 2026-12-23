@@ -1,0 +1,224 @@
+{
+  "startedAt": "2026-12-23T00:45:31.629Z",
+  "endsAt": "2026-12-23T07:45:31.629Z",
+  "intervalMinutes": 15,
+  "source": "GitHub REST API, read-only",
+  "cyclesDone": 11,
+  "nextCycleAt": "2026-12-23T08:00:31.629Z",
+  "lastActiveAt": "2026-12-23T08:00:24.129Z",
+  "processed": [
+    {
+      "repo": "Marouane2005/AgentTaint",
+      "number": 55,
+      "at": "2026-12-23T00:46:01.276Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3630,
+      "at": "2026-12-23T00:46:32.921Z"
+    },
+    {
+      "repo": "Marouane2005/AgentTaint",
+      "number": 54,
+      "at": "2026-12-23T00:46:57.956Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3627,
+      "at": "2026-12-23T00:47:22.710Z"
+    },
+    {
+      "repo": "Marouane2005/AgentTaint",
+      "number": 53,
+      "at": "2026-12-23T01:01:01.213Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3622,
+      "at": "2026-12-23T01:01:25.994Z"
+    },
+    {
+      "repo": "Marouane2005/AgentTaint",
+      "number": 52,
+      "at": "2026-12-23T01:16:01.359Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3615,
+      "at": "2026-12-23T01:16:26.103Z"
+    },
+    {
+      "repo": "Marouane2005/AgentTaint",
+      "number": 51,
+      "at": "2026-12-23T01:31:00.913Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3614,
+      "at": "2026-12-23T01:31:25.732Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3606,
+      "at": "2026-12-23T02:54:07.971Z"
+    },
+    {
+      "repo": "openai/openai-agents-js",
+      "number": 3075,
+      "at": "2026-12-23T02:54:32.919Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3601,
+      "at": "2026-12-23T03:01:01.215Z"
+    },
+    {
+      "repo": "openai/openai-agents-js",
+      "number": 3034,
+      "at": "2026-12-23T03:01:26.130Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3590,
+      "at": "2026-12-23T03:16:01.126Z"
+    },
+    {
+      "repo": "openai/openai-agents-js",
+      "number": 645,
+      "at": "2026-12-23T03:16:26.012Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3577,
+      "at": "2026-12-23T03:31:00.990Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3576,
+      "at": "2026-12-23T03:31:25.772Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3543,
+      "at": "2026-12-23T03:46:00.928Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3532,
+      "at": "2026-12-23T03:46:25.758Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3449,
+      "at": "2026-12-23T07:23:55.609Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3425,
+      "at": "2026-12-23T07:24:20.497Z"
+    },
+    {
+      "repo": "langchain-ai/langgraphjs",
+      "number": 3418,
+      "at": "2026-12-23T08:00:24.118Z"
+    }
+  ],
+  "waiting": [
+    "langchain-ai/langgraphjs#3352",
+    "langchain-ai/langgraphjs#3345",
+    "langchain-ai/langgraphjs#3314",
+    "langchain-ai/langgraphjs#3307",
+    "langchain-ai/langgraphjs#3290",
+    "langchain-ai/langgraphjs#3264",
+    "langchain-ai/langgraphjs#3256",
+    "langchain-ai/langgraphjs#3250",
+    "langchain-ai/langgraphjs#3234",
+    "langchain-ai/langgraphjs#3232",
+    "langchain-ai/langgraphjs#3205",
+    "langchain-ai/langgraphjs#3202",
+    "langchain-ai/langgraphjs#3199",
+    "langchain-ai/langgraphjs#3197",
+    "langchain-ai/langgraphjs#3196",
+    "langchain-ai/langgraphjs#3195",
+    "langchain-ai/langgraphjs#3194",
+    "langchain-ai/langgraphjs#3188",
+    "langchain-ai/langgraphjs#3176",
+    "langchain-ai/langgraphjs#3175",
+    "langchain-ai/langgraphjs#3166",
+    "langchain-ai/langgraphjs#3150",
+    "langchain-ai/langgraphjs#3104",
+    "langchain-ai/langgraphjs#3097",
+    "langchain-ai/langgraphjs#3078",
+    "langchain-ai/langgraphjs#3070",
+    "langchain-ai/langgraphjs#3069",
+    "langchain-ai/langgraphjs#3068",
+    "langchain-ai/langgraphjs#3053",
+    "langchain-ai/langgraphjs#3033",
+    "langchain-ai/langgraphjs#2990",
+    "langchain-ai/langgraphjs#2947",
+    "langchain-ai/langgraphjs#2939",
+    "langchain-ai/langgraphjs#2916",
+    "langchain-ai/langgraphjs#2909",
+    "langchain-ai/langgraphjs#2908",
+    "langchain-ai/langgraphjs#2907",
+    "langchain-ai/langgraphjs#2898",
+    "langchain-ai/langgraphjs#2897",
+    "langchain-ai/langgraphjs#2895",
+    "langchain-ai/langgraphjs#2880",
+    "langchain-ai/langgraphjs#2878",
+    "langchain-ai/langgraphjs#2873",
+    "langchain-ai/langgraphjs#2859",
+    "langchain-ai/langgraphjs#2840",
+    "langchain-ai/langgraphjs#2752",
+    "langchain-ai/langgraphjs#2725",
+    "langchain-ai/langgraphjs#2721",
+    "langchain-ai/langgraphjs#2716",
+    "langchain-ai/langgraphjs#2693",
+    "langchain-ai/langgraphjs#2656",
+    "langchain-ai/langgraphjs#2646",
+    "langchain-ai/langgraphjs#2633",
+    "langchain-ai/langgraphjs#2589",
+    "langchain-ai/langgraphjs#2574",
+    "langchain-ai/langgraphjs#2502",
+    "langchain-ai/langgraphjs#2446",
+    "langchain-ai/langgraphjs#2017",
+    "langchain-ai/langgraphjs#1820",
+    "langchain-ai/langgraphjs#1769",
+    "langchain-ai/langgraphjs#1746",
+    "langchain-ai/langgraphjs#1739",
+    "langchain-ai/langgraphjs#1738",
+    "langchain-ai/langgraphjs#1700",
+    "langchain-ai/langgraphjs#1533",
+    "langchain-ai/langgraphjs#1524",
+    "langchain-ai/langgraphjs#1494",
+    "langchain-ai/langgraphjs#1303",
+    "langchain-ai/langgraphjs#1178",
+    "langchain-ai/langgraphjs#1158",
+    "langchain-ai/langgraphjs#1141",
+    "langchain-ai/langgraphjs#879",
+    "langchain-ai/langgraphjs#777",
+    "langchain-ai/langgraphjs#595",
+    "langchain-ai/langgraphjs#594",
+    "langchain-ai/langgraphjs#536"
+  ],
+  "failures": {},
+  "errors": [
+    {
+      "at": "2026-12-23T08:00:24.120Z",
+      "message": "the shift ended before every pending issue was triaged"
+    }
+  ],
+  "skippedPullRequests": {
+    "Marouane2005/AgentTaint": 3,
+    "langchain-ai/langgraphjs": 151,
+    "openai/openai-agents-js": 10
+  },
+  "restarts": [
+    {
+      "at": "2026-12-23T00:46:14.600Z",
+      "lastActiveAt": "2026-12-23T00:46:01.276Z",
+      "resumed": "resuming from triage of issue langchain-ai/langgraphjs#3630 (already completed: fetch)"
+    }
+  ],
+  "finishedAt": "2026-12-23T08:00:24.124Z"
+}

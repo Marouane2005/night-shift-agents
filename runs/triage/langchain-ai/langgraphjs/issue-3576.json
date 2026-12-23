@@ -1,0 +1,30 @@
+{
+  "issue": {
+    "repo": "langchain-ai/langgraphjs",
+    "number": 3576,
+    "title": "StateGraph assigns message IDs to fields outside its input schema",
+    "state": "open",
+    "labels": [],
+    "author": "xxxGameLifexxx",
+    "updatedAt": "2026-12-11T05:26:41Z",
+    "url": "https://github.com/langchain-ai/langgraphjs/issues/3576"
+  },
+  "triage": {
+    "kind": "bug",
+    "confidence": "low",
+    "priority": "medium",
+    "suggestedLabels": [
+      "bug"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "needs-human",
+    "reasons": [
+      "the kind \"bug\" is a guess, few signals matched"
+    ],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T03:31:25.767Z"
+}

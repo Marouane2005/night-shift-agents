@@ -1,0 +1,32 @@
+{
+  "issue": {
+    "repo": "openai/openai-agents-js",
+    "number": 3034,
+    "title": "OpenAIConversationsSession throws on conversations that contain a developer message",
+    "state": "open",
+    "labels": [
+      "needs-more-info"
+    ],
+    "author": "abhiramshaji-cyber",
+    "updatedAt": "2026-12-21T11:46:15Z",
+    "url": "https://github.com/openai/openai-agents-js/issues/3034"
+  },
+  "triage": {
+    "kind": "bug",
+    "confidence": "low",
+    "priority": "medium",
+    "suggestedLabels": [
+      "bug"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "needs-human",
+    "reasons": [
+      "the kind \"bug\" is a guess, few signals matched"
+    ],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T03:01:26.126Z"
+}

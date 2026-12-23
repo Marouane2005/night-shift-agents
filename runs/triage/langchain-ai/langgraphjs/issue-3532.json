@@ -1,0 +1,30 @@
+{
+  "issue": {
+    "repo": "langchain-ai/langgraphjs",
+    "number": 3532,
+    "title": "useStream always requests the \"values\" stream mode when messages are read, even with an explicit streamMode",
+    "state": "open",
+    "labels": [],
+    "author": "connorimes",
+    "updatedAt": "2026-12-04T00:38:20Z",
+    "url": "https://github.com/langchain-ai/langgraphjs/issues/3532"
+  },
+  "triage": {
+    "kind": "docs",
+    "confidence": "low",
+    "priority": "low",
+    "suggestedLabels": [
+      "documentation"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "needs-human",
+    "reasons": [
+      "the kind \"docs\" is a guess, few signals matched"
+    ],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T03:46:25.755Z"
+}

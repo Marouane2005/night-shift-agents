@@ -1,0 +1,30 @@
+{
+  "issue": {
+    "repo": "langchain-ai/langgraphjs",
+    "number": 3418,
+    "title": "langgraph-api: getState ignores select on the /threads/:thread_id/state endpoints",
+    "state": "open",
+    "labels": [],
+    "author": "Johannes7549",
+    "updatedAt": "2026-11-19T16:50:48Z",
+    "url": "https://github.com/langchain-ai/langgraphjs/issues/3418"
+  },
+  "triage": {
+    "kind": "bug",
+    "confidence": "low",
+    "priority": "medium",
+    "suggestedLabels": [
+      "bug"
+    ],
+    "missingInfo": [],
+    "possibleDuplicates": []
+  },
+  "review": {
+    "status": "needs-human",
+    "reasons": [
+      "the kind \"bug\" is a guess, few signals matched"
+    ],
+    "confirmedDuplicates": []
+  },
+  "recordedAt": "2026-12-23T08:00:24.113Z"
+}
