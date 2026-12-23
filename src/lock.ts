@@ -1,5 +1,6 @@
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { StartupError } from "./errors.ts";
 
 function isRunning(pid: number): boolean {
   try {
@@ -27,7 +28,7 @@ export function takeLock(runsDir: string): () => void {
   const file = join(runsDir, "night.lock");
   const owner = readOwner(file);
   if (owner !== undefined && owner !== process.pid && isRunning(owner)) {
-    throw new Error(`Process ${owner} is already working in ${runsDir}. Stop it first, or delete ${file} if that process is something else.`);
+    throw new StartupError(`process ${owner} is already working in the runs directory. Stop it first, or delete night.lock there if that process is something else.`);
   }
   writeFileSync(file, `${process.pid}\n`);
   return () => rmSync(file, { force: true });

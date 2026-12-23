@@ -57,6 +57,9 @@ override the file:
 | `--step-delay-seconds` | `NIGHTSHIFT_STEP_DELAY_SECONDS` | 0 |
 | `--runs-dir` | `NIGHTSHIFT_RUNS_DIR` | `runs` |
 
+The config file and the runs folder must be inside the working directory, your home directory or the temp
+directory.
+
 A two-minute run on real GitHub data:
 
 ```bash
@@ -133,7 +136,7 @@ npm test
 npm run typecheck
 ```
 
-The tests cover classification, duplicates, the log format, the request budget, and resuming after a `SIGKILL`
+The tests cover classification, duplicates, the settings, the log format, the request budget, and resuming after a `SIGKILL`
 between steps.
 
 ## License

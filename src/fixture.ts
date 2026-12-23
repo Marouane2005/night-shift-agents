@@ -1,4 +1,6 @@
+import { StartupError } from "./errors.ts";
 import { readJson } from "./files.ts";
+import { displayPath } from "./paths.ts";
 import type { Issue, IssueList, IssueRef, IssueSource } from "./types.ts";
 
 /** Reads made-up issues from a local file, for the demo and the tests. */
@@ -9,9 +11,9 @@ export class FixtureSource implements IssueSource {
   constructor(file: string) {
     const issues = readJson<Issue[]>(file);
     if (!issues) {
-      throw new Error(`Fixture file not found: ${file}`);
+      throw new StartupError("the fixture file of the config was not found");
     }
-    this.description = `local fixture ${file} (not real GitHub data)`;
+    this.description = `local fixture ${displayPath(file)} (not real GitHub data)`;
     this.issues = issues;
   }
 

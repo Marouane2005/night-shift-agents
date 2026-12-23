@@ -1,7 +1,7 @@
 import { join } from "node:path";
 import { loadConfig } from "./config.ts";
 import type { Config } from "./config.ts";
-import { errorMessage } from "./files.ts";
+import { describeFatalError } from "./errors.ts";
 import { FixtureSource } from "./fixture.ts";
 import { GitHubSource } from "./github.ts";
 import { takeLock } from "./lock.ts";
@@ -37,6 +37,6 @@ async function startNight(config: Config): Promise<void> {
 try {
   await startNight(loadConfig(process.argv.slice(2), process.env));
 } catch (error) {
-  console.error(`Night shift stopped: ${errorMessage(error)}`);
+  console.error(`Night shift stopped: ${describeFatalError(error)}`);
   process.exitCode = 1;
 }

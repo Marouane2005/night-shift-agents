@@ -1,5 +1,7 @@
 import { parseArgs } from "node:util";
+import { StartupError } from "./errors.ts";
 import { readJson } from "./files.ts";
+import { resolveUserPath } from "./paths.ts";
 
 export type Config = {
   repos: string[];
@@ -36,22 +38,40 @@ function toNumber(name: string, value: string | number, allowZero = false): numb
   const number = Number(value);
   const valid = Number.isFinite(number) && (number > 0 || (allowZero && number === 0));
   if (!valid) {
-    throw new Error(`${name} must be a ${allowZero ? "number of 0 or more" : "positive number"}, got "${value}"`);
+    throw new StartupError(`${name} must be a ${allowZero ? "number of 0 or more" : "positive number"}`);
   }
   return number;
 }
 
+function parseFlags(args: string[]) {
+  try {
+    return parseArgs({ args, options: OPTIONS }).values;
+  } catch {
+    const flags = Object.keys(OPTIONS).map((name) => `--${name}`);
+    throw new StartupError(`the command line is not valid, the options are ${flags.join(", ")}, each with a value`);
+  }
+}
+
+function readConfigFile(path: string): Partial<Config> {
+  let file: Partial<Config> | undefined;
+  try {
+    file = readJson<Partial<Config>>(resolveUserPath("--config", path));
+  } catch (error) {
+    throw error instanceof SyntaxError ? new StartupError("the config file is not valid JSON") : error;
+  }
+  if (!file) {
+    throw new StartupError("the config file was not found, check --config and the current directory");
+  }
+  return file;
+}
+
 /** Command-line flags win over environment variables, which win over the config file. */
 export function loadConfig(args: string[], env: NodeJS.ProcessEnv): Config {
-  const { values } = parseArgs({ args, options: OPTIONS });
-  const file = readJson<Partial<Config>>(values.config);
-  if (!file) {
-    throw new Error(`Config file not found: ${values.config}`);
-  }
-  const base: Partial<Config> & typeof DEFAULTS = { ...DEFAULTS, ...file };
+  const values = parseFlags(args);
+  const base: Partial<Config> & typeof DEFAULTS = { ...DEFAULTS, ...readConfigFile(values.config) };
   const repos = base.repos ?? [];
   if (repos.length === 0 || !repos.every((repo) => REPO_NAME.test(repo))) {
-    throw new Error(`${values.config} needs a "repos" list of "owner/name" entries`);
+    throw new StartupError('the config file needs a "repos" list of "owner/name" entries');
   }
   return {
     repos,
@@ -60,7 +80,7 @@ export function loadConfig(args: string[], env: NodeJS.ProcessEnv): Config {
     stepDelaySeconds: toNumber("step-delay-seconds", values["step-delay-seconds"] ?? env.NIGHTSHIFT_STEP_DELAY_SECONDS ?? base.stepDelaySeconds, true),
     maxIssuesPerCycle: toNumber("maxIssuesPerCycle", base.maxIssuesPerCycle),
     cacheMinutes: toNumber("cacheMinutes", base.cacheMinutes, true),
-    runsDir: values["runs-dir"] ?? env.NIGHTSHIFT_RUNS_DIR ?? base.runsDir,
-    fixture: base.fixture
+    runsDir: resolveUserPath("the runs directory", values["runs-dir"] ?? env.NIGHTSHIFT_RUNS_DIR ?? base.runsDir),
+    fixture: base.fixture === undefined ? undefined : resolveUserPath("the fixture file", base.fixture)
   };
 }
