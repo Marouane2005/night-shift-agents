@@ -26,6 +26,25 @@ test("recognises features, docs and questions", () => {
   assert.equal(kindOf("How do I change the port?"), "question");
 });
 
+test("a title that describes a symptom is a bug", () => {
+  for (const title of ["The parser drops the last line", "`limit` config ignored", "list() returns a stale page"]) {
+    const result = classifyIssue(makeIssue({ title }));
+    assert.deepEqual([result.kind, result.confidence], ["bug", "high"], title);
+  }
+});
+
+test("bug report headings decide when the title says nothing", () => {
+  const body = "## Minimal reproduction\n\nCancel the run.";
+  const result = classifyIssue(makeIssue({ title: "Tasks continue after the run is cancelled", body }));
+  assert.deepEqual([result.kind, result.confidence], ["bug", "high"]);
+});
+
+test("a feature title or label outweighs bug report headings", () => {
+  const body = "### Reproduction\n\nNone.\n\n### Error Message and Stack Trace\n\nNone.";
+  assert.equal(classifyIssue(makeIssue({ title: "Add a dark theme", body })).kind, "feature");
+  assert.equal(classifyIssue(makeIssue({ title: "Output is never streamed", body, labels: ["enhancement"] })).kind, "feature");
+});
+
 test("an existing label outweighs the title and is not suggested again", () => {
   const result = classifyIssue(makeIssue({ title: "Add a missing check", labels: ["bug"] }));
   assert.equal(result.kind, "bug");
