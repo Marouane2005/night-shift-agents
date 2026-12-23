@@ -34,6 +34,19 @@ npm install
 npm run night
 ```
 
+The default repositories were picked to give the agents a real backlog, about 100 open issues in December 2026:
+
+| Repository | Why | Open issues |
+| --- | --- | --- |
+| [Marouane2005/AgentTaint](https://github.com/Marouane2005/AgentTaint) | The author's own project | 5 |
+| [langchain-ai/langgraphjs](https://github.com/langchain-ai/langgraphjs) | A busy agent framework with a long backlog of bug reports | 91 |
+| [openai/openai-agents-js](https://github.com/openai/openai-agents-js) | A related framework with few open issues, so new ones stand out | 3 |
+
+The agents take two issues per cycle and switch between repositories, so the work is spread over the night.
+A seven-hour shift has 28 cycles and reaches up to 56 issues. The report lists the rest, and the next shift
+continues with them. To reach more in one night, raise `maxIssuesPerCycle`. Every cycle also looks for new
+issues, and triages an issue again when it was updated.
+
 The repositories and timing are in `nightshift.config.json`. Flags override environment variables, which
 override the file:
 
@@ -107,7 +120,9 @@ How it works:
 
 - GitHub allows 60 requests an hour without a login. Responses are cached, and the agents stop asking when
   five requests are left, then continue in a later cycle.
-- Only the newest 300 issues and pull requests of a repository are read. Pull requests are counted, not triaged.
+- With the default settings a cycle needs about 7 requests, so about 28 an hour.
+- Only the newest 500 open issues and pull requests of a repository are read. Pull requests are counted, not triaged.
+- Closed issues are not read, so a duplicate of a closed issue is not noticed.
 - The rules match English keywords and do not read comments, so the results are suggestions.
 - An issue that fails three times is left alone until it changes, and is listed in the report.
 

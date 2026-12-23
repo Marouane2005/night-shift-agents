@@ -1,12 +1,12 @@
 {
   "repos": [
     "Marouane2005/AgentTaint",
-    "Marouane2005/InvoiceGuard",
-    "Marouane2005/qalam"
+    "langchain-ai/langgraphjs",
+    "openai/openai-agents-js"
   ],
   "hours": 7,
   "intervalMinutes": 15,
   "stepDelaySeconds": 0,
-  "maxIssuesPerCycle": 10,
+  "maxIssuesPerCycle": 2,
   "cacheMinutes": 5
 }
