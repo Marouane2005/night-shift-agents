@@ -19,6 +19,12 @@ const MAX_NAP_MS = 30_000;
 
 const STEP_ACTOR: Record<string, Actor> = { triage: "triager", review: "reviewer" };
 
+/** Takes one issue from each repository in turn, so a large backlog does not hold up the others. */
+export function takeTurns(lists: Issue[][]): Issue[] {
+  const longest = Math.max(0, ...lists.map((list) => list.length));
+  return Array.from({ length: longest }, (_, index) => lists.flatMap((list) => list.slice(index, index + 1))).flat();
+}
+
 function workSteps(nodeIds: readonly string[]): string[] {
   return WORK_STEPS.filter((step) => nodeIds.includes(step));
 }
@@ -111,10 +117,11 @@ export class NightShift {
   private async runCycle(): Promise<void> {
     const cycle = this.state.cyclesDone + 1;
     this.log.write("system", `cycle ${cycle} started`, { cycle });
-    const pending: Issue[] = [];
+    const lists: Issue[][] = [];
     for (const repo of this.config.repos) {
-      pending.push(...(await this.findPending(repo)));
+      lists.push(await this.findPending(repo));
     }
+    const pending = takeTurns(lists);
     const triaged = await this.processPending(pending);
     this.state.cyclesDone = cycle;
     this.state.waiting = pending.filter((issue) => this.needsWork(issue) && !this.state.failures[issueKey(issue)]).map(issueKey);

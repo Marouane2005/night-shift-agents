@@ -42,8 +42,7 @@ function humanItems(state: ShiftState, results: TriageResult[]): string[] {
     .filter(({ review }) => review.status === "needs-human")
     .map((result) => `- ${issueLink(result)}: ${escapeMarkdown(result.review.reasons.join("; "))}`);
   const failed = Object.values(state.failures).map((failure) => `- ${issueKey(failure)}: could not be triaged, see the errors below`);
-  const waiting = state.waiting.map((key) => `- ${key}: not triaged yet, left for the next shift`);
-  return [...flagged, ...failed, ...waiting];
+  return [...flagged, ...failed];
 }
 
 function errorItems(state: ShiftState): string[] {
@@ -70,11 +69,13 @@ export function buildReport(state: ShiftState, store: ResultStore, finishedAt: s
     `- Source: ${state.source}`,
     `- Cycles completed: ${state.cyclesDone}, one every ${state.intervalMinutes} minutes`,
     `- Issues triaged: ${results.length}`,
+    `- Open issues not reached: ${state.waiting.length}`,
     `- Restarts: ${state.restarts.length}`,
     `- Open pull requests skipped: ${pullRequests.join(", ") || "none"}`,
     "",
     ...section("Needs a human", humanItems(state, results), "Nothing was flagged."),
     ...section("What was done", doneTable(results), "No new or updated issues were found."),
+    ...section("Left for the next shift", state.waiting.map((key) => `- ${key}`), "Every open issue was reached."),
     ...section("Errors", errorItems(state), "No errors."),
     ...section("Restarts", restartItems(state), "The process was not restarted."),
     "Kinds, priorities and duplicates are suggestions made by fixed rules. Nothing was posted to GitHub.",

@@ -22,6 +22,16 @@ function budgetHeaders(remaining: number): Record<string, string> {
   return { etag: '"v1"', "x-ratelimit-remaining": String(remaining), "x-ratelimit-reset": String(Math.floor(Date.now() / 1000) + 600) };
 }
 
+test("reads every page of open items", async (context) => {
+  const pullRequests = Array.from({ length: 100 }, (_, index) => ({ ...RAW_PULL_REQUEST, number: 200 - index }));
+  const { source, requests } = createSource(context, 5, [Response.json(pullRequests), Response.json(pullRequests), Response.json([RAW_ISSUE])]);
+  const list = await source.listIssues("demo/app");
+  assert.deepEqual(list.issues.map(({ number }) => number), [1]);
+  assert.equal(list.pullRequests, 200);
+  assert.equal(list.truncated, false);
+  assert.equal(requests.length, 3);
+});
+
 test("separates pull requests and serves a fresh response from the cache", async (context) => {
   const { source, requests } = createSource(context, 5, [Response.json([RAW_ISSUE, RAW_PULL_REQUEST], { headers: budgetHeaders(50) })]);
   const first = await source.listIssues("demo/app");

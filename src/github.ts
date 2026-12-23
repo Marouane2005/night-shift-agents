@@ -4,7 +4,7 @@ import type { Issue, IssueList, IssueRef, IssueSource } from "./types.ts";
 
 const API = "https://api.github.com";
 const PAGE_SIZE = 100;
-const MAX_PAGES = 3;
+const MAX_PAGES = 5;
 const MAX_BODY_LENGTH = 8000;
 const REQUEST_TIMEOUT_MS = 20_000;
 /** Requests left untouched, because the hourly budget is shared by everyone on this IP address. */
@@ -59,16 +59,17 @@ export class GitHubSource implements IssueSource {
     this.fetch = options.fetch ?? fetch;
   }
 
+  /** Lists open items only: closed ones would push old open issues past the page limit. */
   async listIssues(repo: string): Promise<IssueList> {
     const items: GitHubIssue[] = [];
     let truncated = true;
     for (let page = 1; page <= MAX_PAGES && truncated; page += 1) {
-      const batch = await this.get<GitHubIssue[]>(`/repos/${repo}/issues?state=all&per_page=${PAGE_SIZE}&page=${page}`);
+      const batch = await this.get<GitHubIssue[]>(`/repos/${repo}/issues?state=open&per_page=${PAGE_SIZE}&page=${page}`);
       items.push(...batch);
       truncated = batch.length === PAGE_SIZE;
     }
     const issues = items.filter((item) => !item.pull_request).map((item) => toIssue(repo, item));
-    const pullRequests = items.filter((item) => item.pull_request && item.state === "open").length;
+    const pullRequests = items.length - issues.length;
     writeJsonAtomic(this.listFile(repo), issues);
     return { issues, pullRequests, truncated };
   }

@@ -5,7 +5,7 @@ import { describe, test } from "node:test";
 import type { TestContext } from "node:test";
 import type { Config } from "../src/config.ts";
 import { NightLog } from "../src/log.ts";
-import { NightShift } from "../src/shift.ts";
+import { NightShift, takeTurns } from "../src/shift.ts";
 import { newShift, nextSlot } from "../src/state.ts";
 import type { Issue, IssueSource } from "../src/types.ts";
 import { makeIssue, makeTempDir } from "./helpers.ts";
@@ -45,13 +45,31 @@ describe("night shift", { concurrency: true }, () => {
   test("issues left waiting by the request budget are reported", async (context) => {
     const source = makeSource({ pausedUntil: () => new Date(Date.now() + 60_000) });
     const { report } = await runShift(makeConfig(context), source);
-    assert.match(report, /demo\/app#1: not triaged yet, left for the next shift/);
+    assert.match(report, /## Left for the next shift\n\n- demo\/app#1\n/);
   });
 
   test("a repository that cannot be listed is reported", async (context) => {
     const source = makeSource({ listIssues: () => Promise.reject(new Error("GitHub answered 404")) });
     const { report } = await runShift(makeConfig(context), source);
     assert.match(report, /could not list the issues of demo\/app: GitHub answered 404/);
+  });
+
+  test("later cycles skip finished issues and triage updated ones again", async (context) => {
+    const versions = ["2026-01-01T00:00:00Z", "2026-01-01T00:00:00Z", "2026-01-02T00:00:00Z"];
+    let cycle = 0;
+    let current = makeIssue({ title: "Add a dark theme" });
+    const source = makeSource({
+      listIssues: async () => {
+        current = { ...current, updatedAt: versions[Math.min(cycle, versions.length - 1)] };
+        cycle += 1;
+        return { issues: [current], pullRequests: 0, truncated: false };
+      },
+      getIssue: async () => current
+    });
+    const { log } = await runShift({ ...makeConfig(context), hours: 0.001, intervalMinutes: 0.015 }, source);
+    assert.match(log, /cycle 2 done, 0 of 0 pending/);
+    assert.match(log, /cycle 3 done, 1 of 1 pending/);
+    assert.equal(log.match(/record done/g)?.length, 2);
   });
 
   test("a damaged checkpoint is ignored and the issue is triaged from the start", async (context) => {
@@ -63,6 +81,12 @@ describe("night shift", { concurrency: true }, () => {
     assert.match(log, /restarted, no issue was in progress/);
     assert.match(report, /Issues triaged: 1/);
   });
+});
+
+test("repositories take turns", () => {
+  const [a1, a2, a3, b1] = [1, 2, 3, 4].map((number) => makeIssue({ number }));
+  assert.deepEqual(takeTurns([[a1, a2, a3], [], [b1]]), [a1, b1, a2, a3]);
+  assert.deepEqual(takeTurns([]), []);
 });
 
 test("slots missed while the process was down are skipped", () => {
