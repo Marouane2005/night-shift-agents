@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.omega/
+runs-demo/
+runs/cache/
+runs/night.lock
+*.tmp

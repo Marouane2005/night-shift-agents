@@ -1,0 +1,24 @@
+{
+  "name": "night-shift-agents",
+  "version": "1.0.0",
+  "description": "Two Omega agents that triage GitHub issues overnight and survive restarts",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "night": "node src/night.ts",
+    "demo": "bash scripts/pull-the-plug.sh",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "typescript": "^5.8.3"
+  }
+}
