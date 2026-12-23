@@ -1,0 +1,8 @@
+{
+  "repos": ["demo/coffee-timer"],
+  "hours": 0.007,
+  "intervalMinutes": 0.1,
+  "stepDelaySeconds": 0.5,
+  "runsDir": "runs-demo",
+  "fixture": "fixtures/demo-issues.json"
+}

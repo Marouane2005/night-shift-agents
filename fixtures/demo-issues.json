@@ -1,0 +1,61 @@
+[
+  {
+    "repo": "demo/coffee-timer",
+    "number": 1,
+    "title": "Timer crashes when the brew time is zero",
+    "body": "Steps to reproduce:\n\n1. Set the brew time to 0\n2. Press start\n\nExpected: a message. Actual: the app crashes with a stack trace.\nVersion 1.2.0 on Linux.",
+    "state": "open",
+    "labels": [
+      "bug"
+    ],
+    "author": "demo-user",
+    "updatedAt": "2026-01-01T08:00:00Z",
+    "url": "https://example.com/demo/coffee-timer/issues/1"
+  },
+  {
+    "repo": "demo/coffee-timer",
+    "number": 2,
+    "title": "Add a dark theme",
+    "body": "Feature request: a dark theme for early mornings.\n\n## Done when\n\n- The theme follows the system setting.",
+    "state": "open",
+    "labels": [],
+    "author": "demo-user",
+    "updatedAt": "2026-01-02T08:00:00Z",
+    "url": "https://example.com/demo/coffee-timer/issues/2"
+  },
+  {
+    "repo": "demo/coffee-timer",
+    "number": 3,
+    "title": "Fix typo in the README",
+    "body": "The README says \"cofee\" in the install section.",
+    "state": "open",
+    "labels": [
+      "documentation"
+    ],
+    "author": "demo-user",
+    "updatedAt": "2026-01-03T08:00:00Z",
+    "url": "https://example.com/demo/coffee-timer/issues/3"
+  },
+  {
+    "repo": "demo/coffee-timer",
+    "number": 4,
+    "title": "Timer crashes if brew time is zero",
+    "body": "The app crashes with a stack trace when I set the brew time to 0 and press start.",
+    "state": "open",
+    "labels": [],
+    "author": "demo-user",
+    "updatedAt": "2026-01-04T08:00:00Z",
+    "url": "https://example.com/demo/coffee-timer/issues/4"
+  },
+  {
+    "repo": "demo/coffee-timer",
+    "number": 5,
+    "title": "How do I change the alarm sound?",
+    "body": "I could not find it in the settings.",
+    "state": "open",
+    "labels": [],
+    "author": "demo-user",
+    "updatedAt": "2026-01-05T08:00:00Z",
+    "url": "https://example.com/demo/coffee-timer/issues/5"
+  }
+]
