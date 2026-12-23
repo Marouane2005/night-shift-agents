@@ -5,7 +5,6 @@ import type { Config } from "./config.ts";
 import { errorMessage, writeFileAtomic } from "./files.ts";
 import { formatTime } from "./log.ts";
 import type { Actor, NightLog } from "./log.ts";
-import { displayPath } from "./paths.ts";
 import { buildReport } from "./report.ts";
 import { ResultStore } from "./results.ts";
 import { StateStore, markProcessed, newShift, nextSlot } from "./state.ts";
@@ -245,7 +244,7 @@ export class NightShift {
     const finishedAt = new Date().toISOString();
     const file = join(this.config.runsDir, "morning-report.md");
     writeFileAtomic(file, buildReport(this.state, this.results, finishedAt));
-    this.log.write("system", `shift finished: ${this.state.cyclesDone} cycles, ${this.state.processed.length} issues triaged, report written to ${displayPath(file)}`);
+    this.log.write("system", `shift finished: ${this.state.cyclesDone} cycles, ${this.state.processed.length} issues triaged, report written to ${file}`);
     this.state.finishedAt = finishedAt;
     this.store.save(this.state);
   }

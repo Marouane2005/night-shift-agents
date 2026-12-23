@@ -2,8 +2,8 @@ import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import type { ChildProcess } from "node:child_process";
 import { once } from "node:events";
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join, resolve } from "node:path";
 import { describe, test } from "node:test";
 import type { TestContext } from "node:test";
 import { setTimeout as sleep } from "node:timers/promises";
@@ -12,18 +12,20 @@ import { makeIssue, makeTempDir, readLines } from "./helpers.ts";
 
 type LogRecord = { message: string; issue?: string; step?: string };
 
+const PROGRAM = resolve("src/night.ts");
 const KILL_TIMEOUT_MS = 20_000;
 
+/** Every test starts the program in its own project folder. */
 function prepare(context: TestContext, settings: object): { runsDir: string; start: () => ChildProcess } {
   const directory = makeTempDir(context);
   const runsDir = join(directory, "runs");
-  const fixture = join(directory, "issues.json");
-  const config = join(directory, "config.json");
+  const fixture = "fixtures/demo-issues.json";
   const issues = [1, 2].map((number) => makeIssue({ number, title: `Add option ${number}`, body: "x ".repeat(3000) }));
-  writeFileSync(fixture, JSON.stringify(issues));
-  writeFileSync(config, JSON.stringify({ repos: ["demo/app"], runsDir, fixture, ...settings }));
+  mkdirSync(join(directory, "fixtures"));
+  writeFileSync(join(directory, fixture), JSON.stringify(issues));
+  writeFileSync(join(directory, "nightshift.config.json"), JSON.stringify({ repos: ["demo/app"], fixture, ...settings }));
   const start = () => {
-    const child = spawn(process.execPath, ["src/night.ts", "--config", config], { stdio: "ignore" });
+    const child = spawn(process.execPath, [PROGRAM], { cwd: directory, stdio: "ignore" });
     context.after(() => child.kill("SIGKILL"));
     return child;
   };

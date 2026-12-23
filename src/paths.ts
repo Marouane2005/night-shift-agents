@@ -1,30 +1,32 @@
-import { homedir, tmpdir } from "node:os";
-import { relative, resolve, sep } from "node:path";
+import { resolve } from "node:path";
 import { StartupError } from "./errors.ts";
 
-function isInside(folder: string, path: string): boolean {
-  const root = resolve(folder);
-  const prefix = root.endsWith(sep) ? root : `${root}${sep}`;
-  return path === root || path.startsWith(prefix);
-}
+/** The only files and folders the settings can name, relative to the current directory. */
+const CONFIG_FILES = ["nightshift.config.json", "fixtures/demo.config.json"];
+const RUNS_FOLDERS = ["runs", "runs-demo", "runs-demo/short"];
+const FIXTURE_FILES = ["fixtures/demo-issues.json"];
 
 /**
- * Turns a path from the command line, the environment or the config file into an absolute one. It
- * must lead into the working directory, the home directory or the temp directory, so a wrong value
- * cannot reach system files.
+ * Finds the known path that a setting names. The result is always an entry of the list, never the
+ * given text, so a setting cannot lead to any other place on the disk.
  */
-export function resolveUserPath(name: string, value: unknown): string {
-  if (typeof value !== "string" || value === "" || value.includes("\0")) {
-    throw new StartupError(`${name} is not a valid path`);
+function pickKnownPath(name: string, value: unknown, known: string[]): string {
+  for (const path of known) {
+    if (typeof value === "string" && resolve(value) === resolve(path)) {
+      return path;
+    }
   }
-  const path = resolve(value);
-  if (!isInside(process.cwd(), path) && !isInside(homedir(), path) && !isInside(tmpdir(), path)) {
-    throw new StartupError(`${name} must be inside the working directory, the home directory or the temp directory`);
-  }
-  return path;
+  throw new StartupError(`${name} must be one of: ${known.join(", ")}`);
 }
 
-/** Shows a path relative to the working directory when it is inside it, so logs stay free of local folder names. */
-export function displayPath(path: string): string {
-  return isInside(process.cwd(), path) ? relative(process.cwd(), path) || "." : path;
+export function pickConfigFile(value: unknown): string {
+  return pickKnownPath("--config", value, CONFIG_FILES);
+}
+
+export function pickRunsFolder(value: unknown): string {
+  return pickKnownPath("the runs directory", value, RUNS_FOLDERS);
+}
+
+export function pickFixtureFile(value: unknown): string {
+  return pickKnownPath("the fixture file", value, FIXTURE_FILES);
 }

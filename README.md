@@ -57,8 +57,9 @@ override the file:
 | `--step-delay-seconds` | `NIGHTSHIFT_STEP_DELAY_SECONDS` | 0 |
 | `--runs-dir` | `NIGHTSHIFT_RUNS_DIR` | `runs` |
 
-The config file and the runs folder must be inside the working directory, your home directory or the temp
-directory.
+Start it from the project folder. `--runs-dir` accepts `runs`, `runs-demo` or `runs-demo/short`, and `--config`
+accepts `nightshift.config.json` or `fixtures/demo.config.json`. The list is fixed in `src/paths.ts`, so a wrong
+value can never make the agents read or write anywhere else.
 
 A two-minute run on real GitHub data:
 

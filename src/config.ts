@@ -1,7 +1,7 @@
 import { parseArgs } from "node:util";
 import { StartupError } from "./errors.ts";
 import { readJson } from "./files.ts";
-import { resolveUserPath } from "./paths.ts";
+import { pickConfigFile, pickFixtureFile, pickRunsFolder } from "./paths.ts";
 
 export type Config = {
   repos: string[];
@@ -52,15 +52,15 @@ function parseFlags(args: string[]) {
   }
 }
 
-function readConfigFile(path: string): Partial<Config> {
+function readConfigFile(name: string): Partial<Config> {
   let file: Partial<Config> | undefined;
   try {
-    file = readJson<Partial<Config>>(resolveUserPath("--config", path));
+    file = readJson<Partial<Config>>(pickConfigFile(name));
   } catch (error) {
     throw error instanceof SyntaxError ? new StartupError("the config file is not valid JSON") : error;
   }
   if (!file) {
-    throw new StartupError("the config file was not found, check --config and the current directory");
+    throw new StartupError("the config file was not found, start the night shift from the project folder");
   }
   return file;
 }
@@ -80,7 +80,7 @@ export function loadConfig(args: string[], env: NodeJS.ProcessEnv): Config {
     stepDelaySeconds: toNumber("step-delay-seconds", values["step-delay-seconds"] ?? env.NIGHTSHIFT_STEP_DELAY_SECONDS ?? base.stepDelaySeconds, true),
     maxIssuesPerCycle: toNumber("maxIssuesPerCycle", base.maxIssuesPerCycle),
     cacheMinutes: toNumber("cacheMinutes", base.cacheMinutes, true),
-    runsDir: resolveUserPath("the runs directory", values["runs-dir"] ?? env.NIGHTSHIFT_RUNS_DIR ?? base.runsDir),
-    fixture: base.fixture === undefined ? undefined : resolveUserPath("the fixture file", base.fixture)
+    runsDir: pickRunsFolder(values["runs-dir"] ?? env.NIGHTSHIFT_RUNS_DIR ?? base.runsDir),
+    fixture: base.fixture === undefined ? undefined : pickFixtureFile(base.fixture)
   };
 }
